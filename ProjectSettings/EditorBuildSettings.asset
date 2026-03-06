@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/menu utama.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/awalgame.unity
+    guid: 0ad8ba7873683e64aa8878135abfbcaf
+  - enabled: 1
+    path: Assets/Scenes/cave.unity
+    guid: b8ce64a321de55f45aff780405f0df5a
+  - enabled: 1
+    path: Assets/Scenes/cave 2.unity
+    guid: f985a156bbd72c54ea496adc1e337e2b
+  - enabled: 1
+    path: Assets/Scenes/End game.unity
+    guid: 3ca367ba9bfe12141bed06d81193bd0a
+  m_configObjects: {}
